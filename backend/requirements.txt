@@ -1,0 +1,27 @@
+# Writing AI Assistant - Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Data Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# NLP Libraries
+spacy>=3.7.0
+language-tool-python>=2.8.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+httpx>=0.26.0
+
+# Development (optional)
+black>=24.0.0
+isort>=5.13.0
+mypy>=1.8.0
+
+# Note: After installing, download the spaCy model:
+# python -m spacy download en_core_web_sm

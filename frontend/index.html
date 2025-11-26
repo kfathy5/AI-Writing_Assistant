@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Writing AI Assistant - Grammar Checker, Summarizer, and Outline Generator">
+    <title>Writing AI Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <!-- Favicon placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">Writing AI Assistant</h1>
+            <p class="subtitle">Grammar Checker, Summarizer & Outline Generator</p>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tabs" role="tablist">
+            <button
+                class="tab active"
+                id="tab-grammar"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-grammar"
+            >
+                Grammar Checker
+            </button>
+            <button
+                class="tab"
+                id="tab-summarizer"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-summarizer"
+                disabled
+            >
+                Summarizer
+                <span class="coming-soon">Soon</span>
+            </button>
+            <button
+                class="tab"
+                id="tab-outline"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-outline"
+                disabled
+            >
+                Outline Generator
+                <span class="coming-soon">Soon</span>
+            </button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Grammar Checker Panel -->
+            <section
+                id="panel-grammar"
+                class="panel active"
+                role="tabpanel"
+                aria-labelledby="tab-grammar"
+            >
+                <!-- Toolbar -->
+                <div class="toolbar">
+                    <div class="toolbar-left">
+                        <label for="language-select" class="sr-only">Language</label>
+                        <select id="language-select" class="language-select">
+                            <option value="en" selected>English (US)</option>
+                            <!-- Future: Add more languages -->
+                        </select>
+                    </div>
+                    <div class="toolbar-right">
+                        <span id="status-indicator" class="status-indicator" title="API Status">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Ready</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Editor Area -->
+                <div class="editor-wrapper">
+                    <div
+                        id="editor"
+                        class="editor"
+                        contenteditable="true"
+                        role="textbox"
+                        aria-multiline="true"
+                        aria-label="Text editor"
+                        spellcheck="false"
+                        data-placeholder="Start typing or paste your text here..."
+                    ></div>
+
+                    <!-- Editor Footer -->
+                    <div class="editor-footer">
+                        <div class="editor-actions-left">
+                            <button id="btn-paste" class="btn btn-icon" title="Paste from clipboard">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                                    <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                                </svg>
+                                Paste
+                            </button>
+                        </div>
+                        <div class="char-counter">
+                            <span id="char-count">0</span> / <span id="char-limit">5000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="actions">
+                    <button id="btn-check" class="btn btn-primary">
+                        <span class="btn-text">Check Grammar</span>
+                        <span class="btn-loading hidden">
+                            <svg class="spinner" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="31.4 31.4" transform="rotate(-90 12 12)"/>
+                            </svg>
+                            Checking...
+                        </span>
+                    </button>
+                    <button id="btn-clear" class="btn btn-secondary">Clear</button>
+                    <button id="btn-copy" class="btn btn-secondary">Copy</button>
+                </div>
+
+                <!-- Results Panel -->
+                <div id="results-panel" class="results-panel hidden">
+                    <div class="results-header">
+                        <h3 class="results-title">
+                            <span id="issue-count">0</span> issues found
+                        </h3>
+                        <span id="processing-time" class="processing-time"></span>
+                    </div>
+                    <div id="error-list" class="error-list"></div>
+                </div>
+            </section>
+
+            <!-- Summarizer Panel (Coming Soon) -->
+            <section
+                id="panel-summarizer"
+                class="panel"
+                role="tabpanel"
+                aria-labelledby="tab-summarizer"
+                hidden
+            >
+                <div class="coming-soon-panel">
+                    <h2>Summarizer</h2>
+                    <p>This feature is coming soon!</p>
+                </div>
+            </section>
+
+            <!-- Outline Generator Panel (Coming Soon) -->
+            <section
+                id="panel-outline"
+                class="panel"
+                role="tabpanel"
+                aria-labelledby="tab-outline"
+                hidden
+            >
+                <div class="coming-soon-panel">
+                    <h2>Outline Generator</h2>
+                    <p>This feature is coming soon!</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Suggestion Popup -->
+        <div id="suggestion-popup" class="suggestion-popup hidden" role="dialog" aria-label="Correction suggestions">
+            <!-- Dynamically populated -->
+        </div>
+
+        <!-- Toast Notifications -->
+        <div id="toast-container" class="toast-container"></div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by spaCy & LanguageTool | Running locally on your machine</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
