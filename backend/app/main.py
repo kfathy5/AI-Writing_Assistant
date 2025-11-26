@@ -121,9 +121,10 @@ async def general_exception_handler(request: Request, exc: Exception):
 @app.get("/", tags=["Frontend"])
 async def root():
     """Serve the frontend application at root."""
-    index_file = Path(__file__).parent.parent.parent / "static" / "index.html"
+    # Docker container path: /app/static/index.html
+    index_file = Path(__file__).parent.parent / "static" / "index.html"
     if not index_file.exists():
-        # Fallback for local development
+        # Fallback for local development: backend/../frontend
         index_file = Path(__file__).parent.parent.parent / "frontend" / "index.html"
     if index_file.exists():
         return FileResponse(index_file)
@@ -280,10 +281,10 @@ async def get_config():
 # =============================================================================
 
 # Determine static files directory (relative to this file's location)
-# In Docker: /app/static, In development: ../../../frontend
-STATIC_DIR = Path(__file__).parent.parent.parent / "static"
+# In Docker: /app/static (main.py is at /app/app/main.py)
+STATIC_DIR = Path(__file__).parent.parent / "static"
 if not STATIC_DIR.exists():
-    # Fallback for local development
+    # Fallback for local development: backend/../frontend
     STATIC_DIR = Path(__file__).parent.parent.parent / "frontend"
 
 
