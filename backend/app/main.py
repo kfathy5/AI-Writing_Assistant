@@ -288,9 +288,9 @@ if not STATIC_DIR.exists():
     STATIC_DIR = Path(__file__).parent.parent.parent / "frontend"
 
 
-# Mount static files AFTER all API routes to avoid shadowing
+# Mount static files at root AFTER all API routes (catches CSS, JS requests)
 if STATIC_DIR.exists():
-    app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
+    app.mount("/", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
 
 # =============================================================================
