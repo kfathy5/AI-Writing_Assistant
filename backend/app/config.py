@@ -33,6 +33,11 @@ class Settings(BaseSettings):
     RUN_ON_SENTENCE_THRESHOLD: int = 40  # Token count for run-on detection
     FRAGMENT_SENTENCE_THRESHOLD: int = 3  # Token count for fragment detection
 
+    # Proper Noun Detection
+    ENABLE_PROPER_NOUN_DETECTION: bool = True  # Feature flag for easy enable/disable
+    PROPER_NOUN_ENTITY_TYPES: List[str] = ["PERSON", "ORG", "GPE", "NORP", "FAC", "LOC"]
+    MAX_PROPER_NOUN_SUGGESTIONS: int = 3
+
     # CORS Settings (adjust for production)
     CORS_ORIGINS: List[str] = ["*"]
     CORS_ALLOW_CREDENTIALS: bool = False  # Must be False when using "*" origins

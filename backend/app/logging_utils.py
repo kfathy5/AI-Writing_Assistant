@@ -188,6 +188,7 @@ def log_nlp_pipeline(
     spacy_ms: float,
     langtool_ms: float,
     custom_rules_ms: float,
+    propn_rules_ms: float,
     merge_ms: float,
     total_issues: int
 ) -> None:
@@ -198,6 +199,7 @@ def log_nlp_pipeline(
         spacy_ms: Time spent in spaCy processing
         langtool_ms: Time spent in LanguageTool
         custom_rules_ms: Time spent in custom rules
+        propn_rules_ms: Time spent in proper noun detection rules
         merge_ms: Time spent merging issues
         total_issues: Total issues found
     """
@@ -205,6 +207,7 @@ def log_nlp_pipeline(
         f"NLP Pipeline: spacy={spacy_ms:.1f}ms, "
         f"langtool={langtool_ms:.1f}ms, "
         f"custom_rules={custom_rules_ms:.1f}ms, "
+        f"propn_rules={propn_rules_ms:.1f}ms, "
         f"merge={merge_ms:.1f}ms, "
         f"total_issues={total_issues}"
     )

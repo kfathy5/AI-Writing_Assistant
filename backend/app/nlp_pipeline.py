@@ -128,6 +128,147 @@ CUSTOM_SUGGESTIONS = {
     "shouldnt": ["shouldn't"],
 }
 
+# =============================================================================
+# Proper Noun Dictionary
+# =============================================================================
+
+# Comprehensive dictionary of proper nouns for high-confidence corrections
+# Format: "lowercase": {"capitalized": "ProperForm", "type": "ENTITY_TYPE"}
+PROPER_NOUN_DICTIONARY = {
+    # People - Political Figures (US)
+    "trump": {"capitalized": "Trump", "type": "PERSON"},
+    "biden": {"capitalized": "Biden", "type": "PERSON"},
+    "obama": {"capitalized": "Obama", "type": "PERSON"},
+    "clinton": {"capitalized": "Clinton", "type": "PERSON"},
+    "bush": {"capitalized": "Bush", "type": "PERSON"},
+    "reagan": {"capitalized": "Reagan", "type": "PERSON"},
+    "kennedy": {"capitalized": "Kennedy", "type": "PERSON"},
+    "lincoln": {"capitalized": "Lincoln", "type": "PERSON"},
+    "washington": {"capitalized": "Washington", "type": "PERSON"},
+    "jefferson": {"capitalized": "Jefferson", "type": "PERSON"},
+
+    # People - Historical Figures
+    "einstein": {"capitalized": "Einstein", "type": "PERSON"},
+    "newton": {"capitalized": "Newton", "type": "PERSON"},
+    "darwin": {"capitalized": "Darwin", "type": "PERSON"},
+    "shakespeare": {"capitalized": "Shakespeare", "type": "PERSON"},
+    "mozart": {"capitalized": "Mozart", "type": "PERSON"},
+    "picasso": {"capitalized": "Picasso", "type": "PERSON"},
+    "gandhi": {"capitalized": "Gandhi", "type": "PERSON"},
+    "mandela": {"capitalized": "Mandela", "type": "PERSON"},
+
+    # People - Contemporary Figures
+    "musk": {"capitalized": "Musk", "type": "PERSON"},
+    "bezos": {"capitalized": "Bezos", "type": "PERSON"},
+    "gates": {"capitalized": "Gates", "type": "PERSON"},
+    "zuckerberg": {"capitalized": "Zuckerberg", "type": "PERSON"},
+    "jobs": {"capitalized": "Jobs", "type": "PERSON"},
+
+    # Organizations - Tech Companies
+    "google": {"capitalized": "Google", "type": "ORG"},
+    "microsoft": {"capitalized": "Microsoft", "type": "ORG"},
+    "apple": {"capitalized": "Apple", "type": "ORG"},
+    "amazon": {"capitalized": "Amazon", "type": "ORG"},
+    "facebook": {"capitalized": "Facebook", "type": "ORG"},
+    "meta": {"capitalized": "Meta", "type": "ORG"},
+    "netflix": {"capitalized": "Netflix", "type": "ORG"},
+    "twitter": {"capitalized": "Twitter", "type": "ORG"},
+    "tesla": {"capitalized": "Tesla", "type": "ORG"},
+    "spacex": {"capitalized": "SpaceX", "type": "ORG"},
+    "openai": {"capitalized": "OpenAI", "type": "ORG"},
+    "nvidia": {"capitalized": "NVIDIA", "type": "ORG"},
+    "intel": {"capitalized": "Intel", "type": "ORG"},
+    "amd": {"capitalized": "AMD", "type": "ORG"},
+    "ibm": {"capitalized": "IBM", "type": "ORG"},
+    "oracle": {"capitalized": "Oracle", "type": "ORG"},
+    "salesforce": {"capitalized": "Salesforce", "type": "ORG"},
+    "adobe": {"capitalized": "Adobe", "type": "ORG"},
+
+    # Organizations - Other Companies
+    "walmart": {"capitalized": "Walmart", "type": "ORG"},
+    "mcdonalds": {"capitalized": "McDonald's", "type": "ORG"},
+    "starbucks": {"capitalized": "Starbucks", "type": "ORG"},
+    "disney": {"capitalized": "Disney", "type": "ORG"},
+    "nike": {"capitalized": "Nike", "type": "ORG"},
+    "coca cola": {"capitalized": "Coca-Cola", "type": "ORG"},
+    "pepsi": {"capitalized": "Pepsi", "type": "ORG"},
+
+    # Organizations - Media & News
+    "cnn": {"capitalized": "CNN", "type": "ORG"},
+    "bbc": {"capitalized": "BBC", "type": "ORG"},
+    "nytimes": {"capitalized": "NYTimes", "type": "ORG"},
+
+    # Places - Countries
+    "america": {"capitalized": "America", "type": "GPE"},
+    "usa": {"capitalized": "USA", "type": "GPE"},
+    "china": {"capitalized": "China", "type": "GPE"},
+    "india": {"capitalized": "India", "type": "GPE"},
+    "japan": {"capitalized": "Japan", "type": "GPE"},
+    "germany": {"capitalized": "Germany", "type": "GPE"},
+    "france": {"capitalized": "France", "type": "GPE"},
+    "italy": {"capitalized": "Italy", "type": "GPE"},
+    "spain": {"capitalized": "Spain", "type": "GPE"},
+    "canada": {"capitalized": "Canada", "type": "GPE"},
+    "mexico": {"capitalized": "Mexico", "type": "GPE"},
+    "brazil": {"capitalized": "Brazil", "type": "GPE"},
+    "russia": {"capitalized": "Russia", "type": "GPE"},
+    "australia": {"capitalized": "Australia", "type": "GPE"},
+    "england": {"capitalized": "England", "type": "GPE"},
+    "britain": {"capitalized": "Britain", "type": "GPE"},
+    "korea": {"capitalized": "Korea", "type": "GPE"},
+
+    # Places - US States
+    "california": {"capitalized": "California", "type": "GPE"},
+    "texas": {"capitalized": "Texas", "type": "GPE"},
+    "florida": {"capitalized": "Florida", "type": "GPE"},
+    "newyork": {"capitalized": "NewYork", "type": "GPE"},
+
+    # Places - Major Cities
+    "london": {"capitalized": "London", "type": "GPE"},
+    "paris": {"capitalized": "Paris", "type": "GPE"},
+    "tokyo": {"capitalized": "Tokyo", "type": "GPE"},
+    "beijing": {"capitalized": "Beijing", "type": "GPE"},
+    "delhi": {"capitalized": "Delhi", "type": "GPE"},
+    "moscow": {"capitalized": "Moscow", "type": "GPE"},
+    "berlin": {"capitalized": "Berlin", "type": "GPE"},
+    "rome": {"capitalized": "Rome", "type": "GPE"},
+    "madrid": {"capitalized": "Madrid", "type": "GPE"},
+    "sydney": {"capitalized": "Sydney", "type": "GPE"},
+    "dubai": {"capitalized": "Dubai", "type": "GPE"},
+    "singapore": {"capitalized": "Singapore", "type": "GPE"},
+    "hongkong": {"capitalized": "Hong Kong", "type": "GPE"},
+    "losangeles": {"capitalized": "Los Angeles", "type": "GPE"},
+    "chicago": {"capitalized": "Chicago", "type": "GPE"},
+    "houston": {"capitalized": "Houston", "type": "GPE"},
+    "boston": {"capitalized": "Boston", "type": "GPE"},
+    "seattle": {"capitalized": "Seattle", "type": "GPE"},
+    "miami": {"capitalized": "Miami", "type": "GPE"},
+
+    # Multi-word Proper Nouns - Places
+    "new york": {"capitalized": "New York", "type": "GPE"},
+    "los angeles": {"capitalized": "Los Angeles", "type": "GPE"},
+    "san francisco": {"capitalized": "San Francisco", "type": "GPE"},
+    "hong kong": {"capitalized": "Hong Kong", "type": "GPE"},
+    "new delhi": {"capitalized": "New Delhi", "type": "GPE"},
+    "united states": {"capitalized": "United States", "type": "GPE"},
+    "united kingdom": {"capitalized": "United Kingdom", "type": "GPE"},
+    "south korea": {"capitalized": "South Korea", "type": "GPE"},
+    "north korea": {"capitalized": "North Korea", "type": "GPE"},
+    "saudi arabia": {"capitalized": "Saudi Arabia", "type": "GPE"},
+
+    # Multi-word Proper Nouns - Institutions/Buildings
+    "white house": {"capitalized": "White House", "type": "FAC"},
+    "capitol hill": {"capitalized": "Capitol Hill", "type": "FAC"},
+    "pentagon": {"capitalized": "Pentagon", "type": "FAC"},
+    "empire state": {"capitalized": "Empire State", "type": "FAC"},
+
+    # Multi-word Proper Nouns - Organizations
+    "european union": {"capitalized": "European Union", "type": "ORG"},
+    "united nations": {"capitalized": "United Nations", "type": "ORG"},
+    "world bank": {"capitalized": "World Bank", "type": "ORG"},
+    "red cross": {"capitalized": "Red Cross", "type": "ORG"},
+}
+
 def _enhance_suggestions(error_text: str, original_suggestions: List[str]) -> List[str]:
     """
     Enhance suggestions with custom dictionary for tech terms.
@@ -159,6 +300,210 @@ def _enhance_suggestions(error_text: str, original_suggestions: List[str]) -> Li
             return [ai_version] + original_suggestions
 
     return original_suggestions
+
+
+# =============================================================================
+# Proper Noun Detection Helper Functions
+# =============================================================================
+
+def _normalize_entity_text(entity_text: str) -> str:
+    """
+    Normalize entity text for dictionary lookup.
+
+    Handles multi-word entities by converting to lowercase and normalizing spacing.
+
+    Args:
+        entity_text: The entity text from spaCy (e.g., "New York", "trump")
+
+    Returns:
+        Normalized lowercase string for dictionary lookup
+    """
+    return entity_text.lower().strip()
+
+
+def _is_possessive_pattern(token, doc: Doc) -> bool:
+    """
+    Detect if token should be in possessive form.
+
+    Checks:
+    1. Token ends with 's' without apostrophe
+    2. Next token (or nearby token) is a noun (indicating possession)
+    3. Token is not being used as a verb
+    4. Context suggests possession relationship
+
+    Args:
+        token: Current spaCy token to analyze
+        doc: Full spaCy Doc for context
+
+    Returns:
+        True if possessive pattern detected
+
+    Examples:
+        "trumps policies" -> True (possessive)
+        "trumps first acts" -> True (possessive with adjective)
+        "quality trumps quantity" -> False (verb)
+        "the trumps are here" -> False (plural)
+    """
+    # Must end with 's' without apostrophe
+    if not token.text.endswith('s') or "'" in token.text:
+        return False
+
+    # Get next token for context
+    next_idx = token.i + 1
+    if next_idx >= len(doc):
+        return False
+
+    next_token = doc[next_idx]
+
+    # Check if token is being used as a verb (false positive)
+    if token.pos_ == 'VERB':
+        return False
+
+    # Check for plural context (e.g., "the Trumps are...")
+    if token.i > 0:
+        prev_token = doc[token.i - 1]
+        if prev_token.text.lower() == 'the' and next_token.pos_ in ['VERB', 'AUX']:
+            return False  # Likely plural, not possessive
+
+    # Check next token - should be a noun or an adjective modifying a noun
+    if next_token.pos_ in ['NOUN', 'PROPN', 'PRON']:
+        # Direct noun possession
+        return True
+    elif next_token.pos_ in ['ADJ', 'NUM']:  # Also check for numbers (first, second, etc.)
+        # Adjective/Number - check if followed by a noun-like word (e.g., "trumps first acts")
+        # Note: spaCy sometimes misclassifies nouns as verbs (e.g., "acts", "works")
+        # So we look ahead and use lemma + context clues
+        for offset in range(1, 4):  # Check up to 3 tokens ahead
+            check_idx = token.i + 1 + offset
+            if check_idx < len(doc):
+                check_token = doc[check_idx]
+
+                # Accept clear noun indicators
+                if check_token.pos_ in ['NOUN', 'PROPN', 'PRON']:
+                    return True
+
+                # Special handling for words that can be both noun and verb
+                # Common possessive patterns: "someone's first/second/last [acts/works/rights/duties/etc]"
+                if check_token.pos_ == 'VERB':
+                    # Check if it's likely being used as a noun by looking at lemma
+                    # Words like "acts", "works", "rights", "duties" are commonly nouns after possessives
+                    lemma = check_token.lemma_.lower()
+                    noun_verb_words = {'act', 'work', 'right', 'duty', 'move', 'step', 'walk', 'run',
+                                      'talk', 'strike', 'attempt', 'try', 'hit', 'miss', 'call', 'play'}
+                    if lemma in noun_verb_words:
+                        return True
+
+    return False
+
+
+def _should_correct_proper_noun(token, entity, doc: Doc) -> bool:
+    """
+    Determine if proper noun correction should be suggested.
+
+    Prevents false positives by checking:
+    - Token is not a common verb
+    - Entity confidence is sufficient
+    - Context makes sense for proper noun
+
+    Args:
+        token: spaCy token to check
+        entity: spaCy entity span
+        doc: Full document context
+
+    Returns:
+        True if correction should be suggested
+    """
+    # If token is clearly being used as a verb, skip
+    # Example: "quality trumps quantity"
+    if token.pos_ == 'VERB':
+        return False
+
+    # Check for verb-like context using dependency parsing
+    if token.dep_ in ['ROOT', 'ccomp', 'xcomp', 'advcl']:
+        # Token is in verb position in sentence structure
+        # Additional check: if it's followed by an object, likely a verb
+        if token.pos_ not in ['PROPN', 'NOUN']:
+            return False
+
+    # For PERSON entities, check if it's a common verb that happens to be a name
+    if entity.label_ == 'PERSON':
+        common_verbs = {'will', 'may', 'can', 'might', 'mark', 'grant', 'bill', 'rose'}
+        if token.text.lower() in common_verbs:
+            # Skip these unless there's strong evidence it's actually a name
+            # (like being preceded by title, Mr., etc.)
+            if token.i > 0:
+                prev_token = doc[token.i - 1]
+                if prev_token.text.lower() not in ['mr', 'mrs', 'ms', 'dr', 'president', 'senator']:
+                    return False
+
+    return True
+
+
+def _generate_proper_noun_suggestions(token, entity, is_possessive: bool) -> List[str]:
+    """
+    Generate suggestions for proper noun corrections.
+
+    Priority order:
+    1. Check PROPER_NOUN_DICTIONARY for known proper nouns
+    2. Use spaCy entity text if capitalized
+    3. Fall back to title case
+
+    Args:
+        token: spaCy token to correct
+        entity: spaCy entity span
+        is_possessive: Whether possessive form needed
+
+    Returns:
+        List of suggestions (max 3), prioritized by confidence
+    """
+    suggestions = []
+
+    # Normalize entity text for dictionary lookup
+    entity_lower = _normalize_entity_text(entity.text)
+    token_lower = token.text.lower()
+
+    # Check dictionary first for known proper nouns
+    base_form = None
+    if entity_lower in PROPER_NOUN_DICTIONARY:
+        base_form = PROPER_NOUN_DICTIONARY[entity_lower]["capitalized"]
+    elif token_lower in PROPER_NOUN_DICTIONARY:
+        base_form = PROPER_NOUN_DICTIONARY[token_lower]["capitalized"]
+    # Check if removing 's' gives a match (for possessive forms)
+    elif token_lower.endswith('s') and len(token_lower) > 2:
+        potential_base = token_lower[:-1]
+        if potential_base in PROPER_NOUN_DICTIONARY:
+            base_form = PROPER_NOUN_DICTIONARY[potential_base]["capitalized"]
+    # Use entity text if properly capitalized
+    elif entity.text[0].isupper():
+        base_form = entity.text
+    # Default to title case
+    else:
+        base_form = token.text.capitalize()
+
+    # Safety check - ensure base_form is not None
+    if not base_form:
+        base_form = token.text.capitalize()
+
+    # Generate suggestions based on context
+    if is_possessive:
+        # For possessive forms, just add apostrophe-s to the base form
+        # (e.g., "Google" -> "Google's", "Jones" -> "Jones's" or "Jones'")
+        if base_form.endswith('s') or base_form.endswith('S'):
+            # For names ending in 's': Jones -> Jones's (primary) or Jones' (alternative)
+            suggestions.append(f"{base_form}'s")
+            suggestions.append(f"{base_form}'")
+        else:
+            # Standard possessive: add 's
+            suggestions.append(f"{base_form}'s")
+
+        # Also offer non-possessive as alternative
+        if base_form not in suggestions:
+            suggestions.append(base_form)
+    else:
+        # Just capitalization correction
+        suggestions.append(base_form)
+
+    return suggestions[:settings.MAX_PROPER_NOUN_SUGGESTIONS]
 
 
 def init_engines() -> List[str]:
@@ -284,6 +629,13 @@ def analyze_text(text: str, language: str = "en") -> Tuple[List[Issue], Dict[str
     all_issues.extend(cap_issues)
     all_issues.extend(struct_issues)
 
+    # Proper noun detection rules
+    start = time.perf_counter()
+    propn_issues = _run_proper_noun_rules(text, doc)
+    propn_rules_ms = (time.perf_counter() - start) * 1000
+    metrics.checkpoint("proper_noun_rules")
+    all_issues.extend(propn_issues)
+
     # Step 3: Merge and deduplicate issues
     start = time.perf_counter()
     merged_issues = _merge_issues(all_issues)
@@ -298,6 +650,7 @@ def analyze_text(text: str, language: str = "en") -> Tuple[List[Issue], Dict[str
         spacy_ms=spacy_ms,
         langtool_ms=langtool_ms,
         custom_rules_ms=custom_rules_ms,
+        propn_rules_ms=propn_rules_ms,
         merge_ms=merge_ms,
         total_issues=len(merged_issues)
     )
@@ -310,6 +663,7 @@ def analyze_text(text: str, language: str = "en") -> Tuple[List[Issue], Dict[str
             "spacy_ms": round(spacy_ms, 1),
             "language_tool_ms": round(langtool_ms, 1),
             "custom_rules_ms": round(custom_rules_ms, 1),
+            "proper_noun_rules_ms": round(propn_rules_ms, 1),
             "merge_ms": round(merge_ms, 1)
         }
     }
@@ -563,6 +917,200 @@ def _run_structure_rules(text: str, doc: Doc) -> List[Issue]:
     return issues
 
 
+def _run_proper_noun_rules(text: str, doc: Doc) -> List[Issue]:
+    """
+    Run proper noun capitalization and possessive detection rules.
+
+    Detects:
+    1. Lowercase proper nouns that should be capitalized
+    2. Proper nouns in possessive form needing apostrophe
+
+    Uses two approaches:
+    1. spaCy's Named Entity Recognition for detected entities
+    2. Dictionary lookup for known proper nouns not detected by spaCy
+
+    Args:
+        text: Original input text
+        doc: spaCy Doc object with NER and POS tags
+
+    Returns:
+        List of proper noun Issue objects
+    """
+    # Check feature flag
+    if not settings.ENABLE_PROPER_NOUN_DETECTION:
+        return []
+
+    issues: List[Issue] = []
+    issue_counter = 0
+    processed_positions = set()  # Track processed token positions to avoid duplicates
+
+    try:
+        # Approach 1: Check entities detected by spaCy
+        for ent in doc.ents:
+            # Only check relevant entity types
+            if ent.label_ not in settings.PROPER_NOUN_ENTITY_TYPES:
+                continue
+
+            # Get root token (for multi-word entities)
+            root_token = ent.root
+
+            # Check if should correct (avoid false positives)
+            if not _should_correct_proper_noun(root_token, ent, doc):
+                continue
+
+            # Determine if possessive pattern
+            is_possessive = _is_possessive_pattern(root_token, doc)
+
+            # Check if already properly formatted
+            is_capitalized = root_token.text[0].isupper()
+            has_apostrophe = "'" in root_token.text
+
+            # Skip if already correct
+            if is_capitalized and not is_possessive:
+                # Already capitalized and doesn't need possessive - skip
+                continue
+            elif is_capitalized and is_possessive and has_apostrophe:
+                # Already capitalized with apostrophe - skip
+                continue
+            elif not is_capitalized and not is_possessive:
+                # Needs capitalization only
+                pass
+            elif is_capitalized and is_possessive and not has_apostrophe:
+                # Capitalized but missing apostrophe - needs fixing!
+                pass
+            else:
+                # Needs both capitalization and possessive
+                pass
+
+            # Generate suggestions
+            suggestions = _generate_proper_noun_suggestions(
+                root_token, ent, is_possessive
+            )
+
+            # Create issue with appropriate message
+            if is_capitalized and is_possessive:
+                message = "Proper noun needs possessive apostrophe"
+            elif is_possessive:
+                message = "Proper noun should be capitalized and in possessive form"
+            else:
+                message = "Proper noun should be capitalized"
+
+            issue = Issue(
+                id=f"propn_{issue_counter}",
+                start=root_token.idx,
+                end=root_token.idx + len(root_token.text),
+                error_type="grammar",
+                message=message,
+                suggestions=suggestions,
+                rule="PROPER_NOUN_POSSESSIVE" if is_possessive else "PROPER_NOUN_CAP"
+            )
+
+            issues.append(issue)
+            processed_positions.add(root_token.idx)
+            issue_counter += 1
+
+        # Approach 2: Check all tokens against dictionary (for words spaCy missed)
+        for token in doc:
+            # Skip if already processed
+            if token.idx in processed_positions:
+                continue
+
+            # Skip punctuation and spaces
+            if token.is_punct or token.is_space:
+                continue
+
+            # Check if token (or its lowercase form) is in our dictionary
+            # Also check if removing 's' gives a match (for possessive forms like "googles" or "Trumps")
+            token_lower = token.text.lower()
+            base_form = None
+
+            if token_lower in PROPER_NOUN_DICTIONARY:
+                base_form = token_lower
+            elif token_lower.endswith('s') and len(token_lower) > 2:
+                # Check if removing 's' gives a dictionary match
+                potential_base = token_lower[:-1]
+                if potential_base in PROPER_NOUN_DICTIONARY:
+                    base_form = potential_base
+
+            if base_form is None:
+                continue
+
+            # Skip if token is being used as a verb (like "quality trumps quantity")
+            if token.pos_ == 'VERB':
+                continue
+
+            # Create a fake entity for consistency
+            class FakeEntity:
+                def __init__(self, text, label):
+                    self.text = text
+                    self.label_ = label
+                    self.root = None
+
+            fake_ent = FakeEntity(token.text, PROPER_NOUN_DICTIONARY[base_form]["type"])
+            fake_ent.root = token
+
+            # Additional check for verb-like context
+            if token.dep_ in ['ROOT', 'ccomp', 'xcomp', 'advcl'] and token.pos_ not in ['PROPN', 'NOUN']:
+                continue
+
+            # Determine if possessive pattern
+            is_possessive = _is_possessive_pattern(token, doc)
+
+            # Check if already properly formatted
+            is_capitalized = token.text[0].isupper()
+            has_apostrophe = "'" in token.text
+
+            # Skip if already correct
+            if is_capitalized and not is_possessive:
+                # Already capitalized and doesn't need possessive - skip
+                continue
+            elif is_capitalized and is_possessive and has_apostrophe:
+                # Already capitalized with apostrophe - skip
+                continue
+            elif not is_capitalized and not is_possessive:
+                # Needs capitalization only
+                pass
+            elif is_capitalized and is_possessive and not has_apostrophe:
+                # Capitalized but missing apostrophe - needs fixing!
+                pass
+            else:
+                # Needs both capitalization and possessive
+                pass
+
+            # Generate suggestions using dictionary
+            suggestions = _generate_proper_noun_suggestions(
+                token, fake_ent, is_possessive
+            )
+
+            # Create issue with appropriate message
+            if is_capitalized and is_possessive:
+                message = "Proper noun needs possessive apostrophe"
+            elif is_possessive:
+                message = "Proper noun should be capitalized and in possessive form"
+            else:
+                message = "Proper noun should be capitalized"
+
+            issue = Issue(
+                id=f"propn_{issue_counter}",
+                start=token.idx,
+                end=token.idx + len(token.text),
+                error_type="grammar",
+                message=message,
+                suggestions=suggestions,
+                rule="PROPER_NOUN_POSSESSIVE" if is_possessive else "PROPER_NOUN_CAP"
+            )
+
+            issues.append(issue)
+            processed_positions.add(token.idx)
+            issue_counter += 1
+
+        return issues
+    except Exception as e:
+        # Log error but don't crash the entire pipeline
+        logger.error(f"Error in proper noun detection: {e}")
+        return []
+
+
 # =============================================================================
 # Issue Merging and Deduplication
 # =============================================================================
@@ -607,17 +1155,30 @@ def _merge_issues(issues: List[Issue]) -> List[Issue]:
     for issue in unique_issues:
         # Check for significant overlap with already-accepted issues
         has_significant_overlap = False
-        for existing in merged:
+        should_replace_existing = False
+        replace_index = -1
+        for idx, existing in enumerate(merged):
             overlap = _calculate_overlap(
                 (issue.start, issue.end),
                 (existing.start, existing.end)
             )
-            # If >80% overlap and same error type, skip
-            if overlap > 0.8 and issue.error_type == existing.error_type:
-                has_significant_overlap = True
-                break
+            # If >80% overlap, consider prioritization
+            if overlap > 0.8:
+                # Prioritize proper noun issues over LanguageTool issues
+                if issue.rule and issue.rule.startswith("PROPER_NOUN"):
+                    # Replace existing LanguageTool issue with proper noun issue
+                    should_replace_existing = True
+                    replace_index = idx
+                    break
+                elif issue.error_type == existing.error_type:
+                    # Same error type, skip
+                    has_significant_overlap = True
+                    break
 
-        if not has_significant_overlap:
+        if should_replace_existing:
+            # Replace existing issue with proper noun issue
+            merged[replace_index] = issue
+        elif not has_significant_overlap:
             merged.append(issue)
 
     # Reassign IDs for clean sequential numbering
